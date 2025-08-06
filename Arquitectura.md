@@ -21,7 +21,7 @@
 
 - **Accesibilidad**: El sistema debe ser completamente utilizable por personas con discapacidad visual (ceguera o baja visión), sin depender de elementos gráficos
     
-    🔹 **Implementación en tu stack:**
+    🔹 **Implementación:**
     
     - **HTML5 semántico:** usar etiquetas como `<nav>`, `<button>`, `<main>`, etc.
     - **Roles ARIA:** por ejemplo, `aria-label`, `aria-live`, `aria-pressed`.
@@ -30,13 +30,13 @@
     
     🔹 **Dificultad:**
     
-    **Media**, pero totalmente viable.
+    **Media**, 
     
-    Requiere probar con usuarios reales y leer la [[especificación WCAG 2.1](https://www.w3.org/WAI/standards-guidelines/wcag/)](https://www.w3.org/WAI/standards-guidelines/wcag/) (mínimo nivel AA).
+    
     
 - **Usabilidad**:  La aplicación debe ser fácil de entender, con controles simples (solo teclado) y retroalimentación clara.
 
-🔹 **Implementación en tu stack:**
+🔹 **Implementación :**
 
 - Guía por voz automática en cada vista.
 - Feedback sonoro inmediato (acierto/fallo).
@@ -46,11 +46,11 @@
 
 **Media**.
 
-No necesitas librerías avanzadas. Solo buena UX auditiva y simplificar la navegación.
+
 
 - **Rendimiento**: El tiempo de respuesta entre el input del jugador y la respuesta sonora debe ser menor a **300 milisegundos**.
 
-🔹 **Implementación en tu stack:**
+🔹 **Implementación :**
 
 - Precargar los sonidos o textos convertidos a audio localmente.
 - Minimizar llamadas al backend.
@@ -59,11 +59,10 @@ No necesitas librerías avanzadas. Solo buena UX auditiva y simplificar la naveg
 
 🔹 **Dificultad:**
 
-**Media**, pero manejable si evitas depender de servicios externos para cada interacción en tiempo real.
-
+**Media**
 - **Escalabilidad**: El sistema debe poder crecer ligeramente si se aumenta el número de usuarios o se añade más contenido (más modos de juego, estadísticas).
 
-🔹 **Implementación en tu stack:**
+🔹 **Implementación :**
 
 - Código modular en Python y JS.
 - Separar el backend de la lógica de audio y datos.
@@ -73,11 +72,11 @@ No necesitas librerías avanzadas. Solo buena UX auditiva y simplificar la naveg
 
 **Baja a media**.
 
-Para el MVP no necesitas un sistema complejo de microservicios. Solo organizar bien el código desde el inicio
+
 
 - **Disponibilidad**: El juego debe estar disponible la mayoría del tiempo (mínimo 99%) para los usuarios.
 
-🔹 **Implementación en tu stack:**
+🔹 **Implementación :**
 
 - Usar **Heroku** o **Render** con plan gratuito o básico.
 - Monitorear errores con logs simples.
@@ -87,11 +86,10 @@ Para el MVP no necesitas un sistema complejo de microservicios. Solo organizar b
 
 **Baja**.
 
-Con los servicios en la nube mencionados, es fácil tener tu app corriendo sin caídas críticas.
 
 - **Seguridad**: Los datos del usuario deben protegerse adecuadamente (contraseña, correo, puntuaciones).
 
-🔹 **Implementación en tu stack:**
+🔹 **Implementación :**
 
 - Autenticación con JWT (Python `pyjwt`)
 - Hash de contraseñas con `bcrypt`
@@ -102,11 +100,11 @@ Con los servicios en la nube mencionados, es fácil tener tu app corriendo sin c
 
 **Media**.
 
-Fácil si sigues buenas prácticas básicas de seguridad web.
+
 
 - **Mantenibilidad:**  El sistema debe permitir cambios, mejoras y arreglos de manera sencilla.
 
-🔹 **Implementación en tu stack:**
+🔹 **Implementación :**
 
 - Separar frontend (JS/HTML) y backend (Python).
 - Documentar funciones y rutas.
@@ -117,11 +115,11 @@ Fácil si sigues buenas prácticas básicas de seguridad web.
 
 **Baja**.
 
-Depende más del orden que del stack.
+
 
 - Compatibilidad: La app debe funcionar correctamente en navegadores modernos (Chrome, Firefox, Edge, Safari) y en distintos sistemas operativos.
 
-🔹 **Implementación en tu stack:**
+🔹 **Implementación :**
 
 - Evitar tecnologías dependientes de un sistema (por ejemplo, evitar Flash o plugins).
 - Probar en al menos 2 navegadores y con lector de pantalla activo.
@@ -131,7 +129,7 @@ Depende más del orden que del stack.
 
 **Media**.
 
-Necesita pruebas en distintas combinaciones, pero no implica cambios grandes.
+
 
 ## 3. Modelado de dominio
 
