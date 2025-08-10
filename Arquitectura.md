@@ -220,6 +220,10 @@ Cada componente representa una parte modular del sistema. A continuación se enu
     - **Docker** para contenerizar la app.
     - **Heroku**, **Render** o **AWS** para desplegar.
 
+<h2><strong>5. Diagrama Arquitectura</strong></h2>
+<img width="572" height="756" alt="Screenshot from 2025-08-10 16-02-02" src="https://github.com/user-attachments/assets/d31c096c-48c9-4d0c-9359-ef3db7ff36e2" />
+
+
 <h2><strong>6. Tecnologías a Emplear</strong></h2>
 
 Componente | Herramienta / Tecnología | Justificación
