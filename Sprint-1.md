@@ -1,5 +1,3 @@
-# Katamaran - Plan de Negocio (Resumen)
-
 ## Sección 1. Resumen Ejecutivo
 
 ### Descripción del Negocio
