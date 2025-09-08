@@ -1,5 +1,3 @@
-# Sprint 0 — Videojuegos accesibles para personas con discapacidad visual
-
 ## 1) Referentes del mercado
 
 ### 1. Space Wave Race
