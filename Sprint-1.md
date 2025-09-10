@@ -112,20 +112,57 @@ Beneficios: entretenimiento inclusivo y mejora cognitiva.
 
 ## Sección 6. Casos de Pruebas (CP)
 
-###  Modo de juego 1
-- Cuando el jugador inicia el primer modo, la asistente de voz debe explicar claramente las reglas antes de que comience la partida.  
-- Si el jugador usa la flechita durante el minuto disponible, el sistema debe asegurar que el tiempo de juego dure exactamente un minuto y no finalice antes.  
+### Modo de Juego 1
+- **CP-01:** Dada la situación en la que el jugador inicia el primer modo, cuándo se produce el evento de inicio, debe pasar que la asistente de voz explique claramente las reglas antes de que comience la partida.  
+- **CP-02:** Dada la situación en la que el jugador interactúa con la flechita durante el minuto disponible, cuándo se produce la ejecución del temporizador, debe pasar que el juego dure exactamente un minuto y no finalice antes.  
 
-###  Modo de juego 2
-- Al acceder al segundo modo, la explicación inicial debe presentarse de forma clara para que el jugador entienda cómo jugar.  
-- Cuando el jugador empieza el segundo modo, el sistema debe ejecutar el juego sin errores ni bloqueos.  
-
-###  Modo de juego 3
-- Al iniciar el tercer modo, la explicación previa debe ser sencilla y comprensible para el jugador.  
-- Durante la partida del tercer modo, los instrumentos deben mostrarse correctamente en pantalla.  
-
-## # High Score (pendiente de usuarios)
-- Una vez que el jugador registrado termina una partida, el sistema debe guardar su puntuación y mostrar la más alta obtenida (High Score).  
-
+**Evidencia de ejecución:**  
+- Narración en momento erróneo → **BUG-01**.  
+- Temporizador corta antes del minuto → **BUG-02**.  
 
 ---
+
+### Modo de Juego 2
+- **CP-03:** Dada la situación en la que el jugador accede al segundo modo, cuándo se produce la explicación inicial, debe pasar que se presente de forma clara para que el jugador entienda cómo jugar.  
+- **CP-04:** Dada la situación en la que el jugador empieza el segundo modo, cuándo se produce el evento de inicio de la partida, debe pasar que el sistema ejecute el juego sin errores ni bloqueos.  
+
+**Evidencia de ejecución:**  
+- Explicación se presenta, pero el juego no funciona correctamente → **BUG-03** (bloqueo crítico).  
+
+---
+
+### Modo de Juego 3
+- **CP-05:** Dada la situación en la que el jugador inicia el tercer modo, cuándo se produce la explicación previa, debe pasar que sea sencilla y comprensible.  
+- **CP-06:** Dada la situación en la que el jugador juega el tercer modo, cuándo se producen las presentaciones de instrumentos, debe pasar que los instrumentos se muestren correctamente en pantalla.  
+
+**Evidencia de ejecución:**  
+- Explicación confusa y desajuste de instrumentos → **BUG-04**.  
+
+---
+
+### High Score (pendiente de usuarios)
+- **CP-07:** Dada la situación en la que un jugador registrado termina una partida, cuándo se produce el guardado de resultados, debe pasar que el sistema guarde su puntuación.  
+- **CP-08:** Dada la situación en la que un jugador registrado consulta su perfil, cuándo se produce la visualización del High Score, debe pasar que se muestre la puntuación más alta obtenida.  
+
+**Evidencia de ejecución:**  
+- High Score “quemado” y no guarda por usuario → **BUG-05**.  
+
+---
+
+## Reporte de Errores
+
+- **BUG-01:** Narración en momento incorrecto (Modo 1).  
+- **BUG-02:** Temporizador termina antes de lo esperado (Modo 1).  
+- **BUG-03:** Juego no inicia correctamente (Modo 2).  
+- **BUG-04:** Explicación confusa y desajuste en instrumentos (Modo 3).  
+- **BUG-05:** High Score global quemado (sin usuarios).  
+
+---
+
+## Conexión HU–CP–Errores
+
+- **HU7–HU12 (Modos de juego)** → conectan con **CP-01 a CP-06** → errores: **BUG-01, BUG-02, BUG-03, BUG-04**.  
+- **HU16–HU18 (Perfil y progreso)** → conectan con **CP-07 y CP-08** → error: **BUG-05**.  
+
+**Conclusión:** Existe trazabilidad clara entre Historias de Usuario (HU), Casos de Prueba (CP) y Reporte de Errores (BUG), lo cual garantiza control sobre la calidad del producto y facilita la gestión de correcciones en futuros sprints.
+
