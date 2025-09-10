@@ -110,4 +110,22 @@ Beneficios: entretenimiento inclusivo y mejora cognitiva.
 - **Tecnológicos:** Unity, librerías de audio espacial, servidores escalables.  
 - **Redes:** alianzas con ONGs, instituciones y plataformas digitales.
 
+## Sección 6. Casos de Pruebas (CP)
+
+###  Modo de juego 1
+- Cuando el jugador inicia el primer modo, la asistente de voz debe explicar claramente las reglas antes de que comience la partida.  
+- Si el jugador usa la flechita durante el minuto disponible, el sistema debe asegurar que el tiempo de juego dure exactamente un minuto y no finalice antes.  
+
+###  Modo de juego 2
+- Al acceder al segundo modo, la explicación inicial debe presentarse de forma clara para que el jugador entienda cómo jugar.  
+- Cuando el jugador empieza el segundo modo, el sistema debe ejecutar el juego sin errores ni bloqueos.  
+
+###  Modo de juego 3
+- Al iniciar el tercer modo, la explicación previa debe ser sencilla y comprensible para el jugador.  
+- Durante la partida del tercer modo, los instrumentos deben mostrarse correctamente en pantalla.  
+
+## # High Score (pendiente de usuarios)
+- Una vez que el jugador registrado termina una partida, el sistema debe guardar su puntuación y mostrar la más alta obtenida (High Score).  
+
+
 ---
