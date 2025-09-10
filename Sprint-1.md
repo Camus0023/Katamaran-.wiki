@@ -166,3 +166,8 @@ Beneficios: entretenimiento inclusivo y mejora cognitiva.
 
 **Conclusión:** Existe trazabilidad clara entre Historias de Usuario (HU), Casos de Prueba (CP) y Reporte de Errores (BUG), lo cual garantiza control sobre la calidad del producto y facilita la gestión de correcciones en futuros sprints.
 
+## Sección 7. Video del Software
+
+
+https://github.com/user-attachments/assets/e4624e3f-afaf-40a5-b03b-172fc2baaa80
+
