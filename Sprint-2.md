@@ -1,5 +1,5 @@
 ## Seccion 1. Plan financiero. 
 
-## Pruebas de usabilidad. 
+## Seccion 2. Pruebas de usabilidad. 
 
-## Video del funcionamiento del MVP 2. 
+## Seccion 3. Video del funcionamiento del MVP 2. 
