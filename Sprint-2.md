@@ -224,6 +224,30 @@ Existe una trazabilidad clara entre **Historias de Usuario (HU)**, **Casos de Pr
 - **Estado actual:** El **Modo de Juego 1** está completamente funcional. Las incidencias previas (narración y temporizador) fueron corregidas y validadas.  
 - **Pendientes críticos:** Resolver **BUG-03** (Modo 2), **BUG-04** (Modo 3) y **BUG-05** (High Score) para asegurar la estabilidad total del producto antes del próximo sprint.
 
+# Protocolo de Pruebas de Usabilidad
+
+| Protocolo | Descripción |
+|:-----------|:-------------|
+| **Tareas** | • Iniciar el juego Katamaran y navegar por el menú principal utilizando comandos auditivos o por voz.<br>• Completar el primer nivel identificando correctamente las señales sonoras de dirección y obstáculos.<br>• Ajustar el volumen y la velocidad de respuesta desde el menú de configuración.<br>• |
+
+| **Hipótesis y preguntas** | • Se espera que los usuarios con discapacidad visual puedan navegar y jugar sin asistencia visual externa.<br>• Las tareas deben poder completarse únicamente con retroalimentación auditiva y/o háptica.<br>• Se anticipa que los jugadores comprendan las instrucciones sin necesidad de interfaz visual.<br>• ¿El sistema de sonido direccional es suficiente para guiar al jugador con precisión?<br>• ¿El tiempo de respuesta de los controles afecta la percepción de accesibilidad y disfrute?<br>• Los criterios de evaluación incluyen tasa de éxito en la tarea, número de errores de navegación, tiempo promedio de respuesta y nivel de satisfacción percibido (medido mediante entrevista). |
+
+---
+
+# Pruebas Automáticas de Software
+
+El proyecto debe contar con una estrategia de pruebas automáticas que garanticen la calidad, accesibilidad y correcto funcionamiento del juego **Katamaran**, asegurando una experiencia fluida e inclusiva.  
+La estrategia se documenta en la siguiente tabla:
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|:---------------|:---------------|:---------------|
+| **Reproducción de sonidos direccionales** | Unitarias, Escenarios, Performance | Validar que los sonidos se reproduzcan en la dirección y momento correctos, garantizando una experiencia auditiva coherente con la posición del jugador. |
+| **Reconocimiento de comandos de voz** | Unitarias, Integración, E2E | Comprobar que los comandos de voz se reconozcan con precisión y que las acciones correspondientes se ejecuten sin retraso. |
+| **Sistema de menús accesibles** | Unitarias, E2E | Verificar que los menús puedan ser navegados completamente mediante lector de voz o control por audio sin depender de elementos visuales. |
+| **Progresión del juego y niveles** | Escenarios, Integración, Golden | Validar la lógica de progreso, almacenamiento del avance y la coherencia entre niveles, garantizando una experiencia sin bloqueos. |
+| **Configuraciones de accesibilidad (volumen, velocidad, idioma)** | Unitarias, Integración | Confirmar que las configuraciones se guarden correctamente y que los cambios sean aplicados de inmediato durante la partida. |
+| **Sistema de puntuación** | Unitarias, E2E | Verificar que el cálculo de puntajes, tiempo y logros se realice correctamente y que los resultados sean comunicados por audio sin errores. |
+
 
 https://github.com/user-attachments/assets/e7299fb6-2a34-4a52-898b-1c09b14e57f8
 
