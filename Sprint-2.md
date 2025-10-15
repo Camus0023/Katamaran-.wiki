@@ -10,9 +10,9 @@ Para dar a conocer **Katamaran**, una aplicación de videojuegos auditivos inclu
 - **Secundario**: Familias y organizaciones (ONGs como la Fundación ONCE o institutos locales en Medellín). Estos segmentos tienen hábitos de consumo orientados a herramientas educativas y terapéuticas, con un mercado en crecimiento del 15% anual en accesibilidad digital.
 
 ### Estrategias de Promoción
-- **Marketing Digital Accesible**: Campañas en redes sociales (Instagram, TikTok, YouTube) con contenido auditivo y descripciones alt-text para screen readers. Colaboraciones con influencers en comunidades de discapacidad (e.g., YouTubers ciegos como Molly Burke). Presupuesto proyectado: 58,500,000 COP en ads targeted (Facebook Ads con filtros por intereses en accesibilidad).
+- **Marketing Digital Accesible**: Campañas en redes sociales (Instagram, TikTok, YouTube) con contenido auditivo y descripciones alt-text para screen readers. Colaboraciones con influencers en comunidades de discapacidad (ej., YouTubers ciegos como Molly Burke). Presupuesto proyectado: 58,500,000 COP en ads targeted (Facebook Ads con filtros por intereses en accesibilidad).
 - **Contenido Orgánico y SEO**: Blog y podcast sobre accesibilidad en gaming, optimizado para búsquedas como "juegos auditivos para ciegos". App Store Optimization (ASO) en Google Play y App Store para visibilidad orgánica.
-- **Alianzas y Eventos**: Partnerships con ONGs (e.g., alianzas con institutos de rehabilitación en Colombia) para pruebas beta y endorsements. Participación en ferias de accesibilidad (e.g., CES o eventos locales en Medellín). Costo estimado: 39,000,000 COP en patrocinios y viajes.
+- **Alianzas y Eventos**: Partnerships con ONGs (ej., alianzas con institutos de rehabilitación en Colombia) para pruebas beta y endorsements. Participación en ferias de accesibilidad (ej., CES o eventos locales en Medellín). Costo estimado: 39,000,000 COP en patrocinios y viajes.
 - **Estrategia de Contenido**: Videos demo auditivos y testimonios de usuarios reales para construir confianza. Campañas de email marketing a listas de ONGs (cumpliendo GDPR y normativas locales).
 
 ### Canales de Venta
@@ -58,7 +58,7 @@ Costos que se mantienen independientes del número de productos o clientes, esti
 
 Por ejemplo, para el caso de las empanadas, el costo fijo sería el personal para la elaboración y las ventas, el horno o máquinas requeridas para su preparación, el alquiler del local y los impuestos.
 
-Costos independientes del volumen de ventas, estimados mensualmente para mantener la operación (e.g., servidores, mantenimiento app).
+Costos independientes del volumen de ventas, estimados mensualmente para mantener la operación (ej., servidores, mantenimiento app).
 
 | Rubro                  | Valor mensual (COP)   |
 |------------------------|-----------------------|
@@ -73,7 +73,7 @@ Son costos asociados a la cantidad de productos o clientes.
 
 Por ejemplo, para el caso de las empanadas, los costos variables están asociados al costo que tiene la producción de una nueva unidad; insumos como el aceite, la harina, los ingredientes para el relleno, etc.
 
-Asociados a la cantidad de usuarios o ventas (e.g., comisiones por suscripciones).
+Asociados a la cantidad de usuarios o ventas (ej., comisiones por suscripciones).
 
 | Rubro                  | Valor por unidad o cliente (COP) |
 |------------------------|----------------------------------|
@@ -116,7 +116,6 @@ Resuma las tablas de la proyección anual y genere una gráfica en el tiempo en 
 Resumen anual: Activos (195,000,000 COP en cash inicial + ingresos), Pasivos (78,000,000 COP en deudas iniciales), Patrimonio (312,000,000 COP propio). Estructura saludable: 70% capital propio vs. 30% deuda.
 
 El punto de equilibrio se alcanza en el **mes 6**, cuando ingresos (48,750,000) igualan egresos (44,850,000 aproximado, ajustado por variables). Gráfica descriptiva: Línea de ingresos sube linealmente de 9,750,000 a 107,250,000; egresos suben de 31,200,000 a 68,250,000. Cruce en mes 6, mostrando viabilidad (ROI proyectado 25% anual). Proyecciones a 3 años: Año 2 ingresos 1,170,000,000 COP; Año 3 1,950,000,000 COP, con equilibrio sostenido.
-
 
 ## Seccion 2. Pruebas de usabilidad. 
 
