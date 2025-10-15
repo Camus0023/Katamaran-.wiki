@@ -120,3 +120,6 @@ El punto de equilibrio se alcanza en el **mes 6**, cuando ingresos (48,750,000) 
 ## Seccion 2. Pruebas de usabilidad. 
 
 ## Seccion 3. Video del funcionamiento del MVP 2. 
+
+https://github.com/user-attachments/assets/e7299fb6-2a34-4a52-898b-1c09b14e57f8
+
