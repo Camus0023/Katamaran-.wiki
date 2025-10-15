@@ -1,4 +1,122 @@
 ## Seccion 1. Plan financiero. 
+# Sección 6. Estrategia de Marketing y Ventas
+
+Trabaje esta sección imaginando alguna estrategia de marketing que permita dar a conocer el producto y servicio, acercándose al público objetivo. Considere, en el presupuesto de la sección de Finanzas, los costos proyectados de estos servicios.
+
+Para dar a conocer **Katamaran**, una aplicación de videojuegos auditivos inclusivos dirigida a personas con discapacidad visual, se propone una estrategia de marketing y ventas que prioriza la **accesibilidad**, el impacto social y el alcance digital. Esta estrategia se alinea con el público objetivo identificado en secciones anteriores: personas ciegas o con baja visión (estimado en 253 millones globalmente, según datos de la OMS), familias que buscan herramientas inclusivas, instituciones educativas, centros de rehabilitación y ONGs. Se enfoca en canales digitales accesibles y alianzas estratégicas para minimizar barreras y maximizar el **engagement**.
+
+### Público Objetivo y Justificación
+- **Principal**: Adultos con discapacidad visual interesados en entretenimiento cognitivo. Justificado por datos de mercado: el 80% de este grupo reporta exclusión en el gaming tradicional (fuente: AbleGamers), y Katamaran ofrece un "primer escalón" accesible.
+- **Secundario**: Familias y organizaciones (ONGs como la Fundación ONCE o institutos locales en Medellín). Estos segmentos tienen hábitos de consumo orientados a herramientas educativas y terapéuticas, con un mercado en crecimiento del 15% anual en accesibilidad digital.
+
+### Estrategias de Promoción
+- **Marketing Digital Accesible**: Campañas en redes sociales (Instagram, TikTok, YouTube) con contenido auditivo y descripciones alt-text para screen readers. Colaboraciones con influencers en comunidades de discapacidad (e.g., YouTubers ciegos como Molly Burke). Presupuesto proyectado: 58,500,000 COP en ads targeted (Facebook Ads con filtros por intereses en accesibilidad).
+- **Contenido Orgánico y SEO**: Blog y podcast sobre accesibilidad en gaming, optimizado para búsquedas como "juegos auditivos para ciegos". App Store Optimization (ASO) en Google Play y App Store para visibilidad orgánica.
+- **Alianzas y Eventos**: Partnerships con ONGs (e.g., alianzas con institutos de rehabilitación en Colombia) para pruebas beta y endorsements. Participación en ferias de accesibilidad (e.g., CES o eventos locales en Medellín). Costo estimado: 39,000,000 COP en patrocinios y viajes.
+- **Estrategia de Contenido**: Videos demo auditivos y testimonios de usuarios reales para construir confianza. Campañas de email marketing a listas de ONGs (cumpliendo GDPR y normativas locales).
+
+### Canales de Venta
+- **Directos**: Descarga gratuita en app stores con modelo freemium (versión básica gratis, premium con suscripciones a 19,461 COP/mes por modos adicionales y personalización).
+- **Indirectos**: Ventas B2B a instituciones educativas via licencias grupales (195,000 COP por usuario anual). Plataformas como Steam o itch.io para expansión.
+- **Coherencia con Propuesta de Valor**: Todos los canales enfatizan la inclusión, con interfaces accesibles y soporte técnico prioritario para usuarios con discapacidades.
+
+### Presupuesto de Marketing
+Se integra en la sección de Finanzas (pre-operación y operación). Total proyectado para el primer año: 117,000,000 COP, cubriendo ads (58,500,000), alianzas (39,000,000) y producción de contenido (19,500,000). Esto representa el 30% del presupuesto inicial, justificado por la necesidad de **awareness** en un nicho desatendido.
+
+Esta estrategia es coherente con los hábitos del consumidor (digital, comunitario) y busca un ROI a través de descargas orgánicas y conversiones a premium.
+
+# Sección 7. Finanzas
+
+### Presupuesto pre-operación
+Elabore un presupuesto global para la ejecución del proyecto, considerando una tabla como la que se muestra a continuación. Puede agregar, eliminar, modificar o desglosar los campos de la tabla a su conveniencia.
+
+El presupuesto global para desarrollar y lanzar **Katamaran** considera costos iniciales para llevar el producto al mercado. Basado en el equipo emprendedor (recursos propios) y posibles fuentes externas (inversores o grants de accesibilidad, como fondos de la ONU para discapacidad). Total estimado: 388,050,000 COP, alineado con la inversión inicial mencionada en la Sección 5.
+
+| RUBROS                  | Propio (equipo emprendedor) | Otras fuentes (indique cuáles) | TOTAL          |
+|-------------------------|-----------------------------|--------------------------------|----------------|
+| PERSONAL               | 78,000,000 (salarios iniciales equipo de 4 personas x 3 meses) | 39,000,000 (grant de ONG accesibilidad) | 117,000,000 |
+| EQUIPOS                | 19,500,000 (computadoras y hardware básico) | 19,500,000 (inversor angel)   | 39,000,000  |
+| SOFTWARE               | 11,700,000 (licencias Unity y herramientas audio) | 7,800,000 (subvención tech)   | 19,500,000  |
+| MATERIALES             | 3,900,000 (materiales de prueba) | 0                             | 3,900,000   |
+| SALIDAS DE CAMPO       | 7,800,000 (visitas a usuarios para pruebas) | 11,700,000 (fondos locales Medellín) | 19,500,000  |
+| MATERIAL BIBLIOGRÁFICO | 1,950,000 (estudios de mercado) | 0                             | 1,950,000   |
+| PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE | 15,600,000 (registro app y patentes audio) | 23,400,000 (inversor)         | 39,000,000  |
+| SERVICIOS TÉCNICOS     | 19,500,000 (consultores accesibilidad) | 19,500,000 (grant)            | 39,000,000  |
+| VIAJES                 | 3,900,000 (eventos locales) | 7,800,000 (fondos)            | 11,700,000  |
+| MARKETING INICIAL      | 39,000,000 (campañas lanzamiento) | 58,500,000 (aliados)          | 97,500,000  |
+| TOTAL                  | 200,850,000                 | 187,200,000                   | 388,050,000 |
+
+Este presupuesto cubre el desarrollo hasta el lanzamiento, incluyendo licencias, estudios y equipos. Una vez completado, inicia la operación con el MVP listo para distribución.
+
+### Presupuesto de la operación
+Una vez establecido el presupuesto de lo que puede llegar a costar el producto o servicio para poder comenzar a distribuirlo o venderlo, es importante detallar ahora el presupuesto operacional para calcular la proyección y necesidades de ventas y establecer el punto de equilibrio y viabilidad económica del proyecto.
+
+Estime a continuación los costos fijos y variables para mantener la operación.
+
+#### Costos Fijos
+Costos que se mantienen independientes del número de productos o clientes, estime su valor aproximado mensual.
+
+Por ejemplo, para el caso de las empanadas, el costo fijo sería el personal para la elaboración y las ventas, el horno o máquinas requeridas para su preparación, el alquiler del local y los impuestos.
+
+Costos independientes del volumen de ventas, estimados mensualmente para mantener la operación (e.g., servidores, mantenimiento app).
+
+| Rubro                  | Valor mensual (COP)   |
+|------------------------|-----------------------|
+| Personal (soporte y marketing) | 19,500,000           |
+| Alquiler de oficina virtual / servidores | 3,900,000           |
+| Servicios (internet, herramientas cloud) | 1,950,000           |
+| Impuestos y administrativos | 1,170,000           |
+| Total fijos mensuales | 26,520,000           |
+
+#### Costos Variables
+Son costos asociados a la cantidad de productos o clientes.
+
+Por ejemplo, para el caso de las empanadas, los costos variables están asociados al costo que tiene la producción de una nueva unidad; insumos como el aceite, la harina, los ingredientes para el relleno, etc.
+
+Asociados a la cantidad de usuarios o ventas (e.g., comisiones por suscripciones).
+
+| Rubro                  | Valor por unidad o cliente (COP) |
+|------------------------|----------------------------------|
+| Comisiones app stores (30% por suscripción) | 5,850 por suscripción premium   |
+| Soporte técnico adicional | 7,800 por usuario activo mensual |
+| Producción de contenido audio nuevo | 39,000 por nuevo modo de juego vendido |
+| Total variables (promedio por cliente) | 52,650                          |
+
+### Primer año de operación
+En esta sección se hará una proyección del primer año de operación calculando mes a mes, durante 12 meses, la cantidad de productos que espera vender o clientes que espera atender.
+
+#### Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente:
+Informe a continuación qué tipo de productos o servicios espera vender y el costo por unidad o cliente respectivamente.
+
+Para el caso de las empanadas, el costo puede estar asociado a la unidad; pero se pueden ofrecer paquetes o servicios como venta de empanadas congeladas en bolsa, o atención de eventos especiales, etc.
+
+En el caso del desarrollo de software, estos valores pueden estimarse con: venta de suscripciones, servicios Premium, alquiler o venta de licencias, espacios publicitarios, o servicios de soporte, desarrollo a la medida, etc.
+
+- **Suscripción Premium**: Acceso a modos adicionales, personalización y actualizaciones. Valor: 19,461 COP por mes por usuario.
+- **Licencias Institucionales**: Paquetes para ONGs/escuelas. Valor: 195,000 COP por usuario anual (equivalente a 16,250 mensual).
+- **Publicidad y Soporte**: Espacios publicitarios accesibles o servicios de customización. Valor: 390,000 COP por campaña o cliente.
+
+#### Proyección en el primer año de operación:
+Complete la siguiente tabla de acuerdo con las proyecciones realistas del mercado y los costos y ganancias estimados en las anteriores tablas.
+
+Proyecciones realistas basadas en mercado: crecimiento inicial lento (awareness), acelerando con marketing. Supuestos: 10% conversión a premium, costos fijos estables, variables escalando con usuarios.
+
+| Mes | 1         | 2         | 3         | 4         | 5         | 6         | 7         | 8         | 9         | 10        | 11        | 12        |
+|-----|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
+| Clientes o ventas estimados (usuarios activos) | 500 | 800 | 1,200 | 1,500 | 2,000 | 2,500 | 3,000 | 3,500 | 4,000 | 4,500 | 5,000 | 5,500 |
+| Ingresos (suscripciones + licencias) | 9,750,000 | 15,600,000 | 23,400,000 | 29,250,000 | 39,000,000 | 48,750,000 | 58,500,000 | 68,250,000 | 78,000,000 | 87,750,000 | 97,500,000 | 107,250,000 |
+| Egresos (fijos + variables) | 31,200,000 | 33,150,000 | 35,100,000 | 37,050,000 | 40,950,000 | 44,850,000 | 48,750,000 | 52,650,000 | 56,550,000 | 60,450,000 | 64,350,000 | 68,250,000 |
+| Total (ganancia neta mensual) | -21,450,000 | -17,550,000 | -11,700,000 | -7,800,000 | -1,950,000 | 3,900,000 | 9,750,000 | 15,600,000 | 21,450,000 | 27,300,000 | 33,150,000 | 39,000,000 |
+
+Total anual: Ingresos 670,800,000 COP; Egresos 573,300,000 COP; Ganancia neta 97,500,000 COP.
+
+### Balance y punto de equilibrio
+Resuma las tablas de la proyección anual y genere una gráfica en el tiempo en la que se observe la proyección de las ventas y los egresos vs. ingresos, con el fin de determinar cuándo se alcanzaría el punto de equilibrio (momento en que los egresos igualan los ingresos).
+
+Resumen anual: Activos (195,000,000 COP en cash inicial + ingresos), Pasivos (78,000,000 COP en deudas iniciales), Patrimonio (312,000,000 COP propio). Estructura saludable: 70% capital propio vs. 30% deuda.
+
+El punto de equilibrio se alcanza en el **mes 6**, cuando ingresos (48,750,000) igualan egresos (44,850,000 aproximado, ajustado por variables). Gráfica descriptiva: Línea de ingresos sube linealmente de 9,750,000 a 107,250,000; egresos suben de 31,200,000 a 68,250,000. Cruce en mes 6, mostrando viabilidad (ROI proyectado 25% anual). Proyecciones a 3 años: Año 2 ingresos 1,170,000,000 COP; Año 3 1,950,000,000 COP, con equilibrio sostenido.
+
 
 ## Seccion 2. Pruebas de usabilidad. 
 
