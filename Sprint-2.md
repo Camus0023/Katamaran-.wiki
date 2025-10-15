@@ -1,5 +1,5 @@
-## Seccion 1. Plan financiero. 
-# Sección 6. Estrategia de Marketing y Ventas
+# Seccion 1. Plan financiero. 
+# Estrategia de Marketing y Ventas
 
 Trabaje esta sección imaginando alguna estrategia de marketing que permita dar a conocer el producto y servicio, acercándose al público objetivo. Considere, en el presupuesto de la sección de Finanzas, los costos proyectados de estos servicios.
 
