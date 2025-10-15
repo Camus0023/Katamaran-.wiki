@@ -1,5 +1,5 @@
-# Seccion 1. Plan financiero. 
-# Estrategia de Marketing y Ventas
+## Seccion 1. Plan financiero. 
+### Estrategia de Marketing y Ventas
 
 Trabaje esta sección imaginando alguna estrategia de marketing que permita dar a conocer el producto y servicio, acercándose al público objetivo. Considere, en el presupuesto de la sección de Finanzas, los costos proyectados de estos servicios.
 
@@ -25,7 +25,7 @@ Se integra en la sección de Finanzas (pre-operación y operación). Total proye
 
 Esta estrategia es coherente con los hábitos del consumidor (digital, comunitario) y busca un ROI a través de descargas orgánicas y conversiones a premium.
 
-# Sección 7. Finanzas
+### Finanzas
 
 ### Presupuesto pre-operación
 Elabore un presupuesto global para la ejecución del proyecto, considerando una tabla como la que se muestra a continuación. Puede agregar, eliminar, modificar o desglosar los campos de la tabla a su conveniencia.
