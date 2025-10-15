@@ -119,7 +119,111 @@ El punto de equilibrio se alcanza en el **mes 6**, cuando ingresos (48,750,000) 
 
 ## Seccion 2. Pruebas de usabilidad. 
 
-## Seccion 3. Video del funcionamiento del MVP 2. 
+## Seccion 3. Video del funcionamiento del MVP 2.
+
+# Sección 6. Casos de Pruebas (CP) — **Reporte Actualizado**
+
+> **Nota:** El Modo de Juego 1 fue verificado y **queda funcional**. Se actualizan los CP y el estado de los bugs asociados.  
+> Los demás modos no han sufrido cambios.
+
+---
+
+## Modo de Juego 1 (actualizado)
+
+**CP-01:**  
+Dada la situación en la que el jugador inicia el primer modo, cuándo se produce el evento de inicio, debe pasar que la asistente de voz explique claramente las reglas antes de que comience la partida.  
+**Estado:** OK — verificado.  
+**Evidencia de ejecución:** La narración se reproduce en el momento correcto, antes del inicio del juego.
+
+---
+
+**CP-02:**  
+Dada la situación en la que el jugador interactúa con la flechita durante el minuto disponible, cuándo se produce la ejecución del temporizador, debe pasar que el juego dure exactamente un minuto y no finalice antes.  
+**Estado:** OK — verificado.  
+**Evidencia de ejecución:** El temporizador cumple con los 60 segundos exactos; no se interrumpe antes de tiempo.
+
+---
+
+**Evidencia de ejecución (previas):**  
+- Narración en momento erróneo → ANTES: BUG-01 → AHORA: Resuelto.  
+- Temporizador corta antes del minuto → ANTES: BUG-02 → AHORA: Resuelto.
+
+**Registro de correcciones:**  
+- **BUG-01:** Narración en momento incorrecto.  
+  - **Estado:** Resuelto.  
+  - **Acción:** Se ajustó la secuencia de eventos para sincronizar la narración con el inicio del juego.  
+- **BUG-02:** Temporizador termina antes de lo esperado.  
+  - **Estado:** Resuelto.  
+  - **Acción:** Se corrigió la lógica del temporizador y su sincronización. Pruebas confirman duración estable de 60 s.
+
+---
+
+## Modo de Juego 2
+
+**CP-03:**  
+Dada la situación en la que el jugador accede al segundo modo, cuándo se produce la explicación inicial, debe pasar que se presente de forma clara para que el jugador entienda cómo jugar.
+
+**CP-04:**  
+Dada la situación en la que el jugador empieza el segundo modo, cuándo se produce el evento de inicio de la partida, debe pasar que el sistema ejecute el juego sin errores ni bloqueos.
+
+**Evidencia de ejecución:**  
+- Explicación se presenta, pero el juego no funciona correctamente → BUG-03 (bloqueo crítico).
+
+---
+
+## Modo de Juego 3
+
+**CP-05:**  
+Dada la situación en la que el jugador inicia el tercer modo, cuándo se produce la explicación previa, debe pasar que sea sencilla y comprensible.
+
+**CP-06:**  
+Dada la situación en la que el jugador juega el tercer modo, cuándo se producen las presentaciones de instrumentos, debe pasar que los instrumentos se muestren correctamente en pantalla.
+
+**Evidencia de ejecución:**  
+- Explicación confusa y desajuste de instrumentos → BUG-04.
+
+---
+
+## High Score (pendiente de usuarios)
+
+**CP-07:**  
+Dada la situación en la que un jugador registrado termina una partida, cuándo se produce el guardado de resultados, debe pasar que el sistema guarde su puntuación.
+
+**CP-08:**  
+Dada la situación en la que un jugador registrado consulta su perfil, cuándo se produce la visualización del High Score, debe pasar que se muestre la puntuación más alta obtenida.
+
+**Evidencia de ejecución:**  
+- High Score “quemado” y no guarda por usuario → BUG-05.
+
+---
+
+## Reporte de Errores (estado actual)
+
+| Código | Descripción | Estado |
+|:-------|:-------------|:--------|
+| **BUG-01** | Narración en momento incorrecto (Modo 1) | Resuelto |
+| **BUG-02** | Temporizador termina antes de lo esperado (Modo 1) | Resuelto |
+| **BUG-03** | Juego no inicia correctamente (Modo 2) | Abierto / Crítico |
+| **BUG-04** | Explicación confusa y desajuste en instrumentos (Modo 3) | Abierto |
+| **BUG-05** | High Score global quemado (sin usuarios) | Abierto |
+
+---
+
+## Conexión HU–CP–Errores (actualizado)
+
+| Historias de Usuario | Casos de Prueba Relacionados | Errores Asociados | Estado |
+|:----------------------|:-----------------------------|:------------------|:--------|
+| **HU7–HU12** (Modos de juego) | CP-01 a CP-06 | BUG-01, BUG-02, BUG-03, BUG-04 | Modo 1 Resuelto; Modos 2 y 3 Abiertos |
+| **HU16–HU18** (Perfil y progreso) | CP-07, CP-08 | BUG-05 | Abierto |
+
+---
+
+## Conclusión (actualizada)
+
+Existe una trazabilidad clara entre **Historias de Usuario (HU)**, **Casos de Prueba (CP)** y **Reporte de Errores (BUG)**.  
+- **Estado actual:** El **Modo de Juego 1** está completamente funcional. Las incidencias previas (narración y temporizador) fueron corregidas y validadas.  
+- **Pendientes críticos:** Resolver **BUG-03** (Modo 2), **BUG-04** (Modo 3) y **BUG-05** (High Score) para asegurar la estabilidad total del producto antes del próximo sprint.
+
 
 https://github.com/user-attachments/assets/e7299fb6-2a34-4a52-898b-1c09b14e57f8
 
