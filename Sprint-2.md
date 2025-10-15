@@ -117,11 +117,7 @@ Resumen anual: Activos (195,000,000 COP en cash inicial + ingresos), Pasivos (78
 
 El punto de equilibrio se alcanza en el **mes 6**, cuando ingresos (48,750,000) igualan egresos (44,850,000 aproximado, ajustado por variables). Gráfica descriptiva: Línea de ingresos sube linealmente de 9,750,000 a 107,250,000; egresos suben de 31,200,000 a 68,250,000. Cruce en mes 6, mostrando viabilidad (ROI proyectado 25% anual). Proyecciones a 3 años: Año 2 ingresos 1,170,000,000 COP; Año 3 1,950,000,000 COP, con equilibrio sostenido.
 
-## Seccion 2. Pruebas de usabilidad. 
-
-## Seccion 3. Video del funcionamiento del MVP 2.
-
-# Sección 6. Casos de Pruebas (CP) — **Reporte Actualizado**
+## Seccion 2. Casos de Pruebas (CP) — **Reporte Actualizado**. 
 
 > **Nota:** El Modo de Juego 1 fue verificado y **queda funcional**. Se actualizan los CP y el estado de los bugs asociados.  
 > Los demás modos no han sufrido cambios.
@@ -248,6 +244,7 @@ La estrategia se documenta en la siguiente tabla:
 | **Configuraciones de accesibilidad (volumen, velocidad, idioma)** | Unitarias, Integración | Confirmar que las configuraciones se guarden correctamente y que los cambios sean aplicados de inmediato durante la partida. |
 | **Sistema de puntuación** | Unitarias, E2E | Verificar que el cálculo de puntajes, tiempo y logros se realice correctamente y que los resultados sean comunicados por audio sin errores. |
 
+## Seccion 3. Video del funcionamiento del MVP 2.
 
 https://github.com/user-attachments/assets/e7299fb6-2a34-4a52-898b-1c09b14e57f8
 
