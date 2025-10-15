@@ -124,7 +124,7 @@ El punto de equilibrio se alcanza en el **mes 6**, cuando ingresos (48,750,000) 
 
 ---
 
-## Modo de Juego 1 (actualizado)
+### Modo de Juego 1 (actualizado)
 
 **CP-01:**  
 Dada la situación en la que el jugador inicia el primer modo, cuándo se produce el evento de inicio, debe pasar que la asistente de voz explique claramente las reglas antes de que comience la partida.  
@@ -154,7 +154,7 @@ Dada la situación en la que el jugador interactúa con la flechita durante el m
 
 ---
 
-## Modo de Juego 2
+### Modo de Juego 2
 
 **CP-03:**  
 Dada la situación en la que el jugador accede al segundo modo, cuándo se produce la explicación inicial, debe pasar que se presente de forma clara para que el jugador entienda cómo jugar.
@@ -167,7 +167,7 @@ Dada la situación en la que el jugador empieza el segundo modo, cuándo se prod
 
 ---
 
-## Modo de Juego 3
+### Modo de Juego 3
 
 **CP-05:**  
 Dada la situación en la que el jugador inicia el tercer modo, cuándo se produce la explicación previa, debe pasar que sea sencilla y comprensible.
@@ -180,7 +180,7 @@ Dada la situación en la que el jugador juega el tercer modo, cuándo se produce
 
 ---
 
-## High Score (pendiente de usuarios)
+### High Score (pendiente de usuarios)
 
 **CP-07:**  
 Dada la situación en la que un jugador registrado termina una partida, cuándo se produce el guardado de resultados, debe pasar que el sistema guarde su puntuación.
@@ -193,7 +193,7 @@ Dada la situación en la que un jugador registrado consulta su perfil, cuándo s
 
 ---
 
-## Reporte de Errores (estado actual)
+### Reporte de Errores (estado actual)
 
 | Código | Descripción | Estado |
 |:-------|:-------------|:--------|
@@ -205,7 +205,7 @@ Dada la situación en la que un jugador registrado consulta su perfil, cuándo s
 
 ---
 
-## Conexión HU–CP–Errores (actualizado)
+### Conexión HU–CP–Errores (actualizado)
 
 | Historias de Usuario | Casos de Prueba Relacionados | Errores Asociados | Estado |
 |:----------------------|:-----------------------------|:------------------|:--------|
@@ -214,13 +214,13 @@ Dada la situación en la que un jugador registrado consulta su perfil, cuándo s
 
 ---
 
-## Conclusión (actualizada)
+### Conclusión (actualizada)
 
 Existe una trazabilidad clara entre **Historias de Usuario (HU)**, **Casos de Prueba (CP)** y **Reporte de Errores (BUG)**.  
 - **Estado actual:** El **Modo de Juego 1** está completamente funcional. Las incidencias previas (narración y temporizador) fueron corregidas y validadas.  
 - **Pendientes críticos:** Resolver **BUG-03** (Modo 2), **BUG-04** (Modo 3) y **BUG-05** (High Score) para asegurar la estabilidad total del producto antes del próximo sprint.
 
-# Protocolo de Pruebas de Usabilidad
+### Protocolo de Pruebas de Usabilidad
 
 | Protocolo | Descripción |
 |:-----------|:-------------|
@@ -230,7 +230,7 @@ Existe una trazabilidad clara entre **Historias de Usuario (HU)**, **Casos de Pr
 
 ---
 
-# Pruebas Automáticas de Software
+### Pruebas Automáticas de Software
 
 El proyecto debe contar con una estrategia de pruebas automáticas que garanticen la calidad, accesibilidad y correcto funcionamiento del juego **Katamaran**, asegurando una experiencia fluida e inclusiva.  
 La estrategia se documenta en la siguiente tabla:
