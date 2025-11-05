@@ -68,9 +68,9 @@ Se pueden encontrar las pruebas en https://github.com/Camus0023/Katamaran-/blob/
 
 | ID | Perfil | Dispositivo | Lector de pantalla / TTS |
 |----|--------|-------------|---------------------------|
-| P1 | Ceguera total | PC portátil | NVDA / TTS interno |
-| P2 | Baja visión | PC de escritorio | Narrador Windows |
-| P3 | Sin discapacidad (control) | Portátil | TTS interno (modo sin pantalla) |
+| P1 | Sin discapacidad | PC portátil | NVDA / TTS interno |
+| P2 | Sin discapacidad | PC portátil | NVDA / TTS interno |
+| P3 | Sin discapacidad | PC portátil | NVDA / TTS interno |
 
 ## Resultados por Tarea
 
