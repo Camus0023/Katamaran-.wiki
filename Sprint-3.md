@@ -48,6 +48,13 @@ Se pueden encontrar las pruebas en https://github.com/Camus0023/Katamaran-/blob/
 
 # Pruebas de Usabilidad:
 ***Fotos de los usuarios
+## Usuario 1
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/7b27e606-014a-433b-8f50-b68ac8edd4f6" />
+
+## Usuario 2
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/1eccd58e-e334-4486-98b3-8c14ee343b3b" />
+
+
 
 **Objetivo:** Evaluar la facilidad de uso, comprensión auditiva y satisfacción general del Modo de Juego 1.  
 **Protocolo:** Los usuarios realizaron tres tareas principales:  
