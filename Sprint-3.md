@@ -1,9 +1,9 @@
 # Pruebas Funcionales Manuales:
 
-**Estado general:** ✅ Modo de Juego 1 completamente funcional y validado.  
+**Estado general:** Modo de Juego 1 completamente funcional y validado.  
 **Cobertura:** Flujo completo desde inicio → instrucciones → ejecución → resultados.
 
-## 🔍 Matriz HU–CP–Resultado
+## Matriz HU–CP–Resultado
 
 | HU | CP | Descripción breve | Resultado |
 |----|----|------------------|------------|
@@ -16,7 +16,7 @@
 
 > Los casos de prueba correspondientes a los modos 2 y 3 no se realizaron, dado que estos modos no fueron desarrollados en la versión actual del producto (v1.0.0).
 
-## 🧾 Reporte de Errores — Estado Final
+## Reporte de Errores — Estado Final
 
 | Código | Descripción | Estado |
 |--------|--------------|--------|
@@ -29,7 +29,7 @@
 Todos los errores identificados durante los sprints previos fueron corregidos.  
 El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
 
-## 🧠 Acta de Cierre de Pruebas — Sprint 3
+## Acta de Cierre de Pruebas — Sprint 3
 
 - **Funcionalidades validadas:**  
   - Inicio guiado por voz.  
@@ -56,7 +56,7 @@ El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
 3. Ajustar volumen y velocidad desde la configuración.
 
 
-## 👥 Participantes
+## Participantes
 
 | ID | Perfil | Dispositivo | Lector de pantalla / TTS |
 |----|--------|-------------|---------------------------|
@@ -64,7 +64,7 @@ El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
 | P2 | Baja visión | PC de escritorio | Narrador Windows |
 | P3 | Sin discapacidad (control) | Portátil | TTS interno (modo sin pantalla) |
 
-## 🧪 Resultados por Tarea
+## Resultados por Tarea
 
 | Participante | T1: Navegar al Modo 1 | T2: Completar el nivel | T3: Ajustar configuración |
 |---------------|------------------------|-------------------------|----------------------------|
@@ -77,13 +77,13 @@ El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
 - Tiempos consistentes entre usuarios (±5 segundos).  
 - Errores leves sin impacto en la experiencia.
 
-## 💬 Comentarios de los Participantes
+## Comentarios de los Participantes
 
 - **P1:** “El juego se entiende completamente con la voz. No necesité ayuda visual en ningún momento.”  
 - **P2:** “La narración y los sonidos direccionales me ayudaron a reaccionar rápido, se siente fluido.”  
 - **P3:** “A pesar de no usar la pantalla, el ritmo del audio hace que sea intuitivo y divertido.”  
 
-## 🧩 Conclusiones de Usabilidad
+## Conclusiones de Usabilidad
 
 - **Experiencia:** Altamente positiva; los participantes lograron completar las tareas sin dificultad.  
 - **Fortalezas:** Guía auditiva clara, ritmo de juego comprensible, retroalimentación inmediata.  
