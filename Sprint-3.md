@@ -47,13 +47,14 @@ El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
 Se pueden encontrar las pruebas en https://github.com/Camus0023/Katamaran-/blob/main/KATAMARAN-GAME-V30/TESTING.md
 
 # Pruebas de Usabilidad:
-***Fotos de los usuarios
 ## Usuario 1
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/7b27e606-014a-433b-8f50-b68ac8edd4f6" />
 
 ## Usuario 2
 <img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/1eccd58e-e334-4486-98b3-8c14ee343b3b" />
 
+## Usuario 3
+![06b74f85-d668-4a97-9e66-2996851f4a99](https://github.com/user-attachments/assets/26082a22-8962-4878-a9e8-7fac6c27d864)
 
 
 **Objetivo:** Evaluar la facilidad de uso, comprensión auditiva y satisfacción general del Modo de Juego 1.  
