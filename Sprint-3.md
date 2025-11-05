@@ -44,7 +44,7 @@ El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
   Se recomienda escalar las mismas pruebas a los futuros modos de juego en próximos sprints.
 
 # Pruebas Automáticas de Software:
-***Con v0. 
+Se pueden encontrar las pruebas en https://github.com/Camus0023/Katamaran-/blob/main/KATAMARAN-GAME-V30/TESTING.md
 
 # Pruebas de Usabilidad:
 ***Fotos de los usuarios
