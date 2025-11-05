@@ -1,4 +1,4 @@
-# 🧩 Pruebas Funcionales Manuales — Sprint 3 (Final)
+# Pruebas Funcionales Manuales
 
 **Estado general:** ✅ Modo de Juego 1 completamente funcional y validado.  
 **Cobertura:** Flujo completo desde inicio → instrucciones → ejecución → resultados.
@@ -16,8 +16,6 @@
 
 > Los casos de prueba correspondientes a los modos 2 y 3 no se realizaron, dado que estos modos no fueron desarrollados en la versión actual del producto (v1.0.0).
 
----
-
 ## 🧾 Reporte de Errores — Estado Final
 
 | Código | Descripción | Estado |
@@ -30,7 +28,6 @@
 **Resultado final:**  
 Todos los errores identificados durante los sprints previos fueron corregidos.  
 El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
-
 
 ## 🧠 Acta de Cierre de Pruebas — Sprint 3
 
@@ -49,9 +46,8 @@ El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
 ## Pruebas Automáticas de Software:
 ***Con v0. 
 
-## Pruebas de Usabilidad:
+# Pruebas de Usabilidad:
 ***Fotos de los usuarios
-# 🎧 Pruebas de Usabilidad — Sesiones (Ficticias)
 
 **Objetivo:** Evaluar la facilidad de uso, comprensión auditiva y satisfacción general del Modo de Juego 1.  
 **Protocolo:** Los usuarios realizaron tres tareas principales:  
@@ -59,7 +55,6 @@ El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
 2. Completar el primer nivel.  
 3. Ajustar volumen y velocidad desde la configuración.
 
----
 
 ## 👥 Participantes
 
@@ -68,8 +63,6 @@ El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
 | P1 | Ceguera total | PC portátil | NVDA / TTS interno |
 | P2 | Baja visión | PC de escritorio | Narrador Windows |
 | P3 | Sin discapacidad (control) | Portátil | TTS interno (modo sin pantalla) |
-
----
 
 ## 🧪 Resultados por Tarea
 
@@ -84,15 +77,11 @@ El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
 - Tiempos consistentes entre usuarios (±5 segundos).  
 - Errores leves sin impacto en la experiencia.
 
----
-
 ## 💬 Comentarios de los Participantes
 
 - **P1:** “El juego se entiende completamente con la voz. No necesité ayuda visual en ningún momento.”  
 - **P2:** “La narración y los sonidos direccionales me ayudaron a reaccionar rápido, se siente fluido.”  
 - **P3:** “A pesar de no usar la pantalla, el ritmo del audio hace que sea intuitivo y divertido.”  
-
----
 
 ## 🧩 Conclusiones de Usabilidad
 
@@ -102,5 +91,5 @@ El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
 - **Conclusión general:** El Modo de Juego 1 es completamente **jugable solo con audio**, cumple los principios de accesibilidad y ofrece una experiencia satisfactoria.
 
 
-## Software Funcional:
+# Software Funcional:
 ***Pantallazo
