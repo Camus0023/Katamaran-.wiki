@@ -92,4 +92,75 @@ Se pueden encontrar las pruebas en https://github.com/Camus0023/Katamaran-/blob/
 
 
 # Software Funcional:
-***Pantallazo
+Read pasted-text.txtThought for 1s# Cómo ejecutar y jugar Katamaran Game
+
+## 1. Clonar el repositorio
+
+Primero, clona el repositorio del proyecto desde GitHub:
+
+```shellscript
+git clone https://github.com/tu-usuario/Katamaran-game-v30.git
+```
+
+## 2. Entrar en la carpeta del proyecto
+
+Una vez clonado, ingresa al directorio del juego:
+
+```shellscript
+cd Katamaran-game-v30
+```
+
+## 3. Instalar los requisitos del proyecto
+
+Asegúrate de tener instaladas las siguientes herramientas en tu sistema:
+
+- **Node.js** (versión 18 o superior)
+- **npm** (versión 9 o superior)
+
+
+Luego instala las dependencias del proyecto ejecutando:
+
+```shellscript
+npm install --legacy-peer-deps
+```
+
+> Este comando descargará todos los módulos necesarios, incluyendo Next.js, React y demás librerías utilizadas por el juego.
+
+
+
+## 4. Ejecutar el servidor de desarrollo
+
+Inicia el entorno de desarrollo con:
+
+```shellscript
+npm run dev
+```
+
+Cuando la compilación finalice, abre tu navegador y accede a:
+
+```plaintext
+http://localhost:3000
+```
+
+Allí podrás jugar Katamaran Game en su versión local.
+
+## 5. Instrucciones básicas del juego
+
+- Usa los controles de dirección para mover tu nave
+- Evita los obstáculos y escucha las señales sonoras para reaccionar a tiempo
+- Tu objetivo es alcanzar la mayor distancia posible sin chocar
+
+
+## 6. Solución de problemas comunes
+
+### Error: 'next' is not recognized
+
+Si ves este error, ejecuta:
+
+```shellscript
+npm install next react react-dom
+```
+
+### Problema en Windows PowerShell
+
+Si usas Windows PowerShell, asegúrate de abrir VS Code como Administrador antes de ejecutar los comandos.
