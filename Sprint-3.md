@@ -1,4 +1,4 @@
-# Pruebas Funcionales Manuales
+# Pruebas Funcionales Manuales:
 
 **Estado general:** ✅ Modo de Juego 1 completamente funcional y validado.  
 **Cobertura:** Flujo completo desde inicio → instrucciones → ejecución → resultados.
@@ -43,7 +43,7 @@ El Modo 1 ofrece una experiencia de juego fluida, coherente y accesible.
   El Modo 1 cumple con los requerimientos funcionales y criterios de accesibilidad establecidos.  
   Se recomienda escalar las mismas pruebas a los futuros modos de juego en próximos sprints.
 
-## Pruebas Automáticas de Software:
+# Pruebas Automáticas de Software:
 ***Con v0. 
 
 # Pruebas de Usabilidad:
