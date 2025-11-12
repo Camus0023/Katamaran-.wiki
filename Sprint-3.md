@@ -1,3 +1,12 @@
+# Proyecto Desplegado
+
+[Katamaran App](https://katttaa-deploy.vercel.app/)
+
+# Video Funcionamiento
+
+[Video](https://youtube.com/shorts/XTt5zfsL_JA)
+
+
 # Pruebas Funcionales Manuales:
 
 **Estado general:** Modo de Juego 1 completamente funcional y validado.  
